@@ -1,16 +1,16 @@
 {
-  "version": "1.13.1",
-  "versionCode": 11301,
-  "releaseDate": "2026-11-14",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.13.1.apk",
-  "sha256": "0d0373bf55681ba9325650910a3de1867ea1b2eb165ba07a4e1dae8382a2ce52",
-  "fileSize": "4.71 MB",
+  "version": "1.13.2",
+  "versionCode": 11302,
+  "releaseDate": "2026-11-16",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.13.2.apk",
+  "sha256": "d55d786fc50c6d56a3f41ea4235562044c3e87a629ce4e93dfccb1813745ea47",
+  "fileSize": "4.50 MB",
   "changelog": [
-    "NOVO: UI «Documentos Fiscais» — lista FT/NC com cadeia de hash, assinatura RSA-PSS, fila de sincronização e exportação SAF-T (AO)",
-    "NOVO: Alerta de stock baixo — badge no header dos produtos e limiar padrão configurável em Definições (5 un.)",
-    "FIX: Motor fiscal guarda descrição/qtd/preço das linhas no SAF-T (não saía vazio)",
-    "FIX: db.js loga eventos blocked/close para diagnóstico de load_error",
-    "Melhorias de estabilidade e correções internas"
+    "NOVO: Notificações locais para entregas (Cordova plugin + Web API fallback)",
+    "NOVO: Geofencing — alerta quando o entregador está perto do cliente (≤50 m)",
+    "NOVO: Clique na notificação abre o detalhe da entrega",
+    "FIX: Correções de estabilidade e segurança",
+    "App assinado com keystore de release (nexfatura-release.keystore)"
   ],
-  "signature": "SLRpBIDFSrp/AVSI3grTdAjY8cG/Sv0nGg0WfXMaNGesyH1Scc2wsgtqBb9+IqUZqgDr1mr0/qtBIDWjgWWWDA=="
+  "signature": "B3DRIXMDKQ9oM0j53B1ttHovCieaeW1RmoVq26iH1VZZ5T+gpVneVIheE6Vj8kA58O4w/+YIisjnQAD/5M5sBw=="
 }
