@@ -1,16 +1,18 @@
 {
-  "version": "1.13.2",
-  "versionCode": 11302,
+  "version": "1.14.0",
+  "versionCode": 11400,
   "releaseDate": "2026-11-16",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.13.2.apk",
-  "sha256": "d55d786fc50c6d56a3f41ea4235562044c3e87a629ce4e93dfccb1813745ea47",
-  "fileSize": "4.50 MB",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.14.0.apk",
+  "sha256": "75a15f0da6bc5ca5b6aa7432b14e64c8820689ba05f5d06f989466a4281cd05d",
+  "fileSize": "5.45 MB",
   "changelog": [
-    "NOVO: Notificações locais para entregas (Cordova plugin + Web API fallback)",
-    "NOVO: Geofencing — alerta quando o entregador está perto do cliente (≤50 m)",
-    "NOVO: Clique na notificação abre o detalhe da entrega",
-    "FIX: Correções de estabilidade e segurança",
-    "App assinado com keystore de release (nexfatura-release.keystore)"
+    "NOVO: Fatura pro-forma — criar, editar, listar e converter orçamentos em venda (FT) (v1.14)",
+    "NOVO: Notificações locais e geofencing para entregas (v1.15)",
+    "SEGURANÇA: criptografia de dados em repouso (AES-GCM-256 + PIN) em clientes, fornecedores, vendas, compras, proformas e definições",
+    "SEGURANÇA: auditoria de acesso — registo de quem acedeu a que tela/documento, quando e que ação",
+    "SEGURANÇA: backup automático encriptado opcional (AES-GCM + PIN)",
+    "SEGURANÇA: blindagem de PIN (PBKDF2 + lockout após 5 falhas, 15 min) com sincronização localStorage + IndexedDB",
+    "Melhorias de estabilidade e correções internas"
   ],
-  "signature": "B3DRIXMDKQ9oM0j53B1ttHovCieaeW1RmoVq26iH1VZZ5T+gpVneVIheE6Vj8kA58O4w/+YIisjnQAD/5M5sBw=="
+  "signature": "gU9iSXmCFafRxzcJuz47evLKeUWSMjQSttmWXspzl1Ns9U7tMfHx9QPOEYkMq56C1KpKw1NVozPz8rQ0HNKiAA=="
 }
