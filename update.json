@@ -3,8 +3,8 @@
   "versionCode": 11400,
   "releaseDate": "2026-11-16",
   "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.14.0.apk",
-  "sha256": "75a15f0da6bc5ca5b6aa7432b14e64c8820689ba05f5d06f989466a4281cd05d",
-  "fileSize": "5.45 MB",
+  "sha256": "9b0f5a3c887b04970e37d8825b85676af0c827537f0189d2b213fb426a0c01e3",
+  "fileSize": "5.7 MB",
   "changelog": [
     "NOVO: Fatura pro-forma — criar, editar, listar e converter orçamentos em venda (FT) (v1.14)",
     "NOVO: Notificações locais e geofencing para entregas (v1.15)",
@@ -14,5 +14,5 @@
     "SEGURANÇA: blindagem de PIN (PBKDF2 + lockout após 5 falhas, 15 min) com sincronização localStorage + IndexedDB",
     "Melhorias de estabilidade e correções internas"
   ],
-  "signature": "gU9iSXmCFafRxzcJuz47evLKeUWSMjQSttmWXspzl1Ns9U7tMfHx9QPOEYkMq56C1KpKw1NVozPz8rQ0HNKiAA=="
+  "signature": "hNH8IziDH8cLm8YF31auxNx5OZI1Gx5RN/cbJLQmEAmzhXiwJEfjXJlZ7/pjwqOlqXEB40BiMnxUzMXpuy1JBw=="
 }
