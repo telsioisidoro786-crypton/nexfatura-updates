@@ -3,7 +3,7 @@
   "versionCode": 11600,
   "releaseDate": "2026-11-17",
   "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.16.0.apk",
-  "sha256": "02ea464c974c35e969ae0480284bf1ce1ddb2f2d653bdcd78b089fe25f845a49",
+  "sha256": "6e5634f47144124c17561d88b121959358ba1dbf1e08293b131db0e7ae205733",
   "fileSize": "5.7 MB",
   "changelog": [
     "NOVO: Timeout de sessão por inatividade (bloqueio automático após 15 min sem uso)",
@@ -16,5 +16,5 @@
     "SEGURANÇA: verificação de assinatura do APK em tempo de execução — recusa executar se o APK não for assinado com a chave de release",
     "Melhorias de estabilidade e correções internas"
   ],
-  "signature": "DXKFMJ93eosTWs1O2LCojAjoTUSDUzJ4ewd26apXqX2nSeXE155sSS9/6uCu2f3PrOgvD4F/lhLWqe3k6ZJJCA=="
+  "signature": "mWPAfe060nKrbCWwogHbn2nGvOHgh287BegH57K9aK+feTzJ3KJASmRsHV4CIERLrXynjyGCsSogjsLFp3eiDw=="
 }
