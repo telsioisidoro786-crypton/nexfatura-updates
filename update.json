@@ -1,18 +1,19 @@
 {
-  "version": "1.14.0",
-  "versionCode": 11400,
-  "releaseDate": "2026-11-16",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.14.0.apk",
-  "sha256": "9b0f5a3c887b04970e37d8825b85676af0c827537f0189d2b213fb426a0c01e3",
+  "version": "1.16.0",
+  "versionCode": 11600,
+  "releaseDate": "2026-11-17",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.16.0.apk",
+  "sha256": "8955770b5ce821581c1c2961edb08c8cc3a879649bf3acfa3527bad83fbe2f95",
   "fileSize": "5.7 MB",
   "changelog": [
-    "NOVO: Fatura pro-forma — criar, editar, listar e converter orçamentos em venda (FT) (v1.14)",
-    "NOVO: Notificações locais e geofencing para entregas (v1.15)",
+    "NOVO: Timeout de sessão por inatividade (bloqueio automático após 15 min sem uso)",
+    "NOVO: LGPD/GDPR — consentimento por finalidade, direito ao esquecimento, anonimização e portabilidade de dados",
+    "NOVO: Backup remoto opcional para servidor próprio (dados sempre criptografados com PIN)",
     "SEGURANÇA: criptografia de dados em repouso (AES-GCM-256 + PIN) em clientes, fornecedores, vendas, compras, proformas e definições",
     "SEGURANÇA: auditoria de acesso — registo de quem acedeu a que tela/documento, quando e que ação",
-    "SEGURANÇA: backup automático encriptado opcional (AES-GCM + PIN)",
-    "SEGURANÇA: blindagem de PIN (PBKDF2 + lockout após 5 falhas, 15 min) com sincronização localStorage + IndexedDB",
+    "SEGURANÇA: proteção contra extração — anti-inspeção (bloqueia F12, DevTools, clique direito), anti-debug, FLAG_SECURE (sem screenshot), debuggable=false, allowBackup=false, usesCleartextTraffic=false",
+    "SEGURANÇA: blindagem de PIN (PBKDF2 + lockout após 5 falhas, 15 min)",
     "Melhorias de estabilidade e correções internas"
   ],
-  "signature": "hNH8IziDH8cLm8YF31auxNx5OZI1Gx5RN/cbJLQmEAmzhXiwJEfjXJlZ7/pjwqOlqXEB40BiMnxUzMXpuy1JBw=="
+  "signature": "THOG2pxcCV/fxK/xtPx0K4zWqVkZJy0Q7kKB/KqiqXY+MfVHQpOUE8ChbYyjiyaLMywQXueiTQA9u/UYIp20Aw=="
 }
