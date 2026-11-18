@@ -1,20 +1,22 @@
 {
   "version": "1.16.0",
   "versionCode": 11600,
-  "releaseDate": "2026-11-17",
+  "releaseDate": "2026-11-18",
   "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.16.0.apk",
-  "sha256": "6e5634f47144124c17561d88b121959358ba1dbf1e08293b131db0e7ae205733",
-  "fileSize": "5.7 MB",
+  "sha256": "6b78ac3ac21c47a3c0a8c9c9c7e2bb134d9a75e4b293e4c1fa5105c3f607e42d",
+  "fileSize": "5.50 MB",
   "changelog": [
-    "NOVO: Timeout de sessão por inatividade (bloqueio automático após 15 min sem uso)",
-    "NOVO: LGPD/GDPR — consentimento por finalidade, direito ao esquecimento, anonimização e portabilidade de dados",
-    "NOVO: Backup remoto opcional para servidor próprio (dados sempre criptografados com PIN)",
-    "SEGURANÇA: criptografia de dados em repouso (AES-GCM-256 + PIN) em clientes, fornecedores, vendas, compras, proformas e definições",
-    "SEGURANÇA: auditoria de acesso — registo de quem acedeu a que tela/documento, quando e que ação",
-    "SEGURANÇA: proteção contra extração — anti-inspeção (bloqueia F12, DevTools, clique direito), anti-debug, FLAG_SECURE (sem screenshot), debuggable=false, allowBackup=false, usesCleartextTraffic=false",
-    "SEGURANÇA: blindagem de PIN (PBKDF2 + lockout após 5 falhas, 15 min)",
-    "SEGURANÇA: verificação de assinatura do APK em tempo de execução — recusa executar se o APK não for assinado com a chave de release",
-    "Melhorias de estabilidade e correções internas"
+    "SEGURANÇA: verificação de integridade do bundle ativada (hash separado em app.bundle.hash)",
+    "SEGURANÇA: validação real da assinatura do APK (compara SHA-256 do certificado com valor esperado)",
+    "SEGURANÇA: AndroidInsecureFileAccessEnabled definido como false",
+    "SEGURANÇA: keystore de release regenerado com senha forte",
+    "SEGURANÇA: auditLog.details criptografado em repouso (AES-GCM-256)",
+    "SEGURANÇA: token JWT de sessão verificado em cada navegação (App.navigate)",
+    "SEGURANÇA: timeout de sessão absoluto (8h) e inatividade (15 min)",
+    "SEGURANÇA: rate limiting de login (lockout após 5 falhas, 15 min)",
+    "CORREÇÃO: android:debuggable removido do AndroidManifest.xml (lint release)",
+    "CORREÇÃO: senhas do build.json e release-signing.properties atualizadas",
+    "Versão 1.16.0 — blindagem de segurança completa para PDV offline"
   ],
-  "signature": "mWPAfe060nKrbCWwogHbn2nGvOHgh287BegH57K9aK+feTzJ3KJASmRsHV4CIERLrXynjyGCsSogjsLFp3eiDw=="
+  "signature": "Qcn2NW9ataL0Vo0pRR1jDITjpPw/FyVA3hDpI1WPdONoJBb+/Y4qAsHnX0uwruGcNkdGQO5GSl/eIAyFcDdoCQ=="
 }
