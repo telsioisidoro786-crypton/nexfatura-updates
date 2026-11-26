@@ -1,26 +1,19 @@
 {
-  "version": "1.16.0",
-  "versionCode": 11600,
-  "releaseDate": "2026-11-19",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.16.0.apk",
-  "sha256": "f9ba51a1edeb5baa3cb3f555c7291a464e4bfa92a1a5587e9ca670096a3ee9d4",
-  "fileSize": "15.60 MB",
+  "version": "1.17.0",
+  "versionCode": 11700,
+  "releaseDate": "2026-11-26",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.17.0.apk",
+  "sha256": "b12458c4daa5e6309ede8a855a93e268b14d9f8160ed2a112575d058bc7481d5",
+  "fileSize": "15.95 MB",
   "changelog": [
-    "SEGURANÇA: verificação de integridade do bundle ativada (hash separado em app.bundle.hash)",
-    "SEGURANÇA: validação real da assinatura do APK (compara SHA-256 do certificado com valor esperado)",
-    "SEGURANÇA: AndroidInsecureFileAccessEnabled definido como false",
-    "SEGURANÇA: keystore de release regenerado com senha forte",
-    "SEGURANÇA: auditLog.details criptografado em repouso (AES-GCM-256)",
-    "SEGURANÇA: token JWT de sessão verificado em cada navegação (App.navigate)",
-    "SEGURANÇA: timeout de sessão absoluto (8h) e inatividade (15 min)",
-    "SEGURANÇA: rate limiting de login (lockout após 5 falhas, 15 min)",
-    "NOVO: Câmbio de moeda via Frankfurter API (AOA → USD, EUR) com cache offline",
-    "NOVO: Geocoding híbrido (online via Nominatim + cache offline em IndexedDB)",
-    "NOVO: Impressora térmica ESC/POS via Bluetooth (plugin Cordova dedicado)",
-    "NOVO: Leitor de código de barras via Google ML Kit (mais rápido e preciso)",
-    "CORREÇÃO: android:debuggable removido do AndroidManifest.xml (lint release)",
-    "CORREÇÃO: senhas do build.json e release-signing.properties atualizadas",
-    "Versão 1.16.0 — blindagem de segurança completa + novos recursos de hardware"
+    "CORREÇÃO: bloqueio de acesso na v1.16 resolvido (falso positivo de root detection: Play Store era tratada como root)",
+    "CORREÇÃO: verificações de assinatura/integridade passaram a ser fail-open quando plugin/hash ausentes",
+    "NOVO: impressora térmica ESC/POS conecta e imprime (descoberta corrigida + API real do plugin BTPrinter)",
+    "NOVO: opção 'Térmica (ESC/POS)' em Definições → Impressoras",
+    "NOVO: recibo impresso com dados fiscais AGT (n.º do documento, NIF, IVA e hash)",
+    "NOVO: botão 'Imprimir documento' na tela Documentos Fiscais (reimpressão de FT/NC/ND)",
+    "NOVO: suporte a QR Code e código de barras CODE128 na impressora térmica",
+    "Versão 1.17.0 — impressora térmica funcional + recibo fiscal"
   ],
-  "signature": "z/TZESND7mlCOpHTckPljkeXkqTWIPeyp1nTQGfx+bpCDrLYDvGrCHylkCfs2KZUGWjkJAmmMTDaZNx+XpqjCw=="
+  "signature": "EpL3hMWR6RnUj/PCZPnHtD5Sq0fe6GoPzKrKUha/sCaoBWzGOwXw1/tMajzuo0k/CBzq0Yq4XNO6VVaPnCf6DQ=="
 }
