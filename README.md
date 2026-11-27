@@ -14,12 +14,12 @@ Repositório oficial de distribuição de atualizações OTA (Over-The-Air) para
 
 | Campo | Valor |
 |-------|-------|
-| **Versão** | `1.19.0` |
-| **Código de versão** | `11900` |
+| **Versão** | `1.20.0` |
+| **Código de versão** | `12000` |
 | **Data de lançamento** | `27/11/2026` |
 | **Tamanho do APK** | `15.95 MB` |
-| **SHA-256** | `62af47104cdf3d3db7ccf81c7f76e8ef1875a966e7fb81060c38df3b644291ba` |
-| **Download** | [nexfatura-1.19.0.apk](https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.19.0.apk) |
+| **SHA-256** | `3b437014936168cd736cb851a44d5f040bfa5e3bf5667494657cb77feb4fff0f` |
+| **Download** | [nexfatura-1.20.0.apk](https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.20.0.apk) |
 | **Manifesto assinado** | [`update.json`](./update.json) |
 
 ---
@@ -61,8 +61,15 @@ nexfatura-updates/
 ├── README.md                 # Este arquivo
 ├── update.json               # Manifesto OTA assinado (Ed25519)
 └── apks/                     # Diretório de APKs publicados
-    └── nexfatura-1.19.0.apk  # APK da versão 1.17.0 (atual)
+    └── nexfatura-1.20.0.apk  # APK da versão 1.17.0 (atual)
 ```
+
+---
+
+## 📋 Changelog — Versão 1.20.0
+
+- Numeração coordenada entre telemóvel e computador, sem duplicados.
+- Melhorias de desempenho da sincronização.
 
 ---
 
@@ -178,7 +185,7 @@ nexfatura-updates/
 | Recurso | URL |
 |---------|-----|
 | Manifesto OTA | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/update.json` |
-| Último APK | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.19.0.apk` |
+| Último APK | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.20.0.apk` |
 | Repositório do App | `https://github.com/telsioisidoro786-crypton/nexfatura-app` |
 | Releases do App | `https://github.com/telsioisidoro786-crypton/nexfatura-app/releases` |
 
