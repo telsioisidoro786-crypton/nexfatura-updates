@@ -1,15 +1,16 @@
 {
-  "version": "1.20.0",
-  "versionCode": 12000,
+  "version": "1.21.0",
+  "versionCode": 12100,
   "releaseDate": "2026-11-27",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.20.0.apk",
-  "sha256": "3b437014936168cd736cb851a44d5f040bfa5e3bf5667494657cb77feb4fff0f",
-  "fileSize": "15.98 MB",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.21.0.apk",
+  "sha256": "e369c733831a30cb693872d7ebfa5400e2a8aeb1e65ead8c11a1cbeeaeb8d50b",
+  "fileSize": "15.99 MB",
   "changelog": [
-    "Numeração de recibos e documentos fiscais coordenada entre o telemóvel e o computador",
-    "Sem duplicados de números mesmo quando os dois dispositivos faturam ao mesmo tempo",
-    "Melhorias de desempenho e fiabilidade da sincronização",
+    "Fatura impressa em duas vias: cliente e empresa",
+    "Código QR fiscal na fatura para verificação rápida",
+    "Leitor de código de barras USB mais estável no computador",
+    "Melhorias de desempenho e pequenas correções",
     "Atualização recomendada para todos os utilizadores"
   ],
-  "signature": "Po9sTpzHRFFm6l5nMq7wE6r1ZOPseimvbY99SYh1PsXylKfIPWMcKhVeiJa6MVLPl7l004097qUtnymuD4+dCg=="
+  "signature": "m8+GWIrZDVk571fHUE3UeMoHeeFr7/xz1Gt4nRWF9IkftqdRG3fWX8CNSkmgbdb/sADYPI8Ou7By1pTfMhgyAg=="
 }
