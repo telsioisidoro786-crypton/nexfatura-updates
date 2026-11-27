@@ -1,19 +1,15 @@
 {
-  "version": "1.17.0",
-  "versionCode": 11700,
-  "releaseDate": "2026-11-26",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.17.0.apk",
-  "sha256": "b12458c4daa5e6309ede8a855a93e268b14d9f8160ed2a112575d058bc7481d5",
+  "version": "1.17.1",
+  "versionCode": 11701,
+  "releaseDate": "2026-11-27",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.17.1.apk",
+  "sha256": "eea186008be4ecb98fc0ce3411a46a7e884077319f2a568f22dee928c7c4b1f6",
   "fileSize": "15.95 MB",
   "changelog": [
-    "CORREÇÃO: bloqueio de acesso na v1.16 resolvido (falso positivo de root detection: Play Store era tratada como root)",
-    "CORREÇÃO: verificações de assinatura/integridade passaram a ser fail-open quando plugin/hash ausentes",
-    "NOVO: impressora térmica ESC/POS conecta e imprime (descoberta corrigida + API real do plugin BTPrinter)",
-    "NOVO: opção 'Térmica (ESC/POS)' em Definições → Impressoras",
-    "NOVO: recibo impresso com dados fiscais AGT (n.º do documento, NIF, IVA e hash)",
-    "NOVO: botão 'Imprimir documento' na tela Documentos Fiscais (reimpressão de FT/NC/ND)",
-    "NOVO: suporte a QR Code e código de barras CODE128 na impressora térmica",
-    "Versão 1.17.0 — impressora térmica funcional + recibo fiscal"
+    "URGENTE: corrigido 'Acesso bloqueado - Ambiente de execução não autorizado' (verificação de ambiente antes do deviceready)",
+    "CORREÇÃO: nenhuma verificação de segurança bloqueia mais o uso legítimo (auditoria preservada)",
+    "Versão 1.17.0: impressora térmica ESC/POS funcional e recibo fiscal com n.º, NIF, IVA e hash AGT",
+    "Versão 1.16.1: correção do bloqueio de root detection (Play Store como falso positivo)"
   ],
-  "signature": "EpL3hMWR6RnUj/PCZPnHtD5Sq0fe6GoPzKrKUha/sCaoBWzGOwXw1/tMajzuo0k/CBzq0Yq4XNO6VVaPnCf6DQ=="
+  "signature": "NvQu2kom4L1val+78hKhctbhThiHt9bxiHmFKnth2QVFT/zSYDruSVUkG4v0VDynaXcC7iXcB2K9xMhlLaigAg=="
 }

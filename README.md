@@ -14,12 +14,12 @@ Repositório oficial de distribuição de atualizações OTA (Over-The-Air) para
 
 | Campo | Valor |
 |-------|-------|
-| **Versão** | `1.17.0` |
-| **Código de versão** | `11700` |
+| **Versão** | `1.17.1` |
+| **Código de versão** | `11701` |
 | **Data de lançamento** | `27/11/2026` |
 | **Tamanho do APK** | `15.95 MB` |
-| **SHA-256** | `b12458c4daa5e6309ede8a855a93e268b14d9f8160ed2a112575d058bc7481d5` |
-| **Download** | [nexfatura-1.17.0.apk](https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.17.0.apk) |
+| **SHA-256** | `eea186008be4ecb98fc0ce3411a46a7e884077319f2a568f22dee928c7c4b1f6` |
+| **Download** | [nexfatura-1.17.1.apk](https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.17.1.apk) |
 | **Manifesto assinado** | [`update.json`](./update.json) |
 
 ---
@@ -61,8 +61,15 @@ nexfatura-updates/
 ├── README.md                 # Este arquivo
 ├── update.json               # Manifesto OTA assinado (Ed25519)
 └── apks/                     # Diretório de APKs publicados
-    └── nexfatura-1.17.0.apk  # APK da versão 1.17.0 (atual)
+    └── nexfatura-1.17.1.apk  # APK da versão 1.17.0 (atual)
 ```
+
+---
+
+## 📋 Changelog — Versão 1.17.1
+
+- **Urgente:** corrigido bloqueio 'Ambiente de execução não autorizado'.
+- Nenhuma verificação de segurança bloqueia mais o uso legítimo.
 
 ---
 
@@ -156,7 +163,7 @@ nexfatura-updates/
 | Recurso | URL |
 |---------|-----|
 | Manifesto OTA | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/update.json` |
-| Último APK | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.17.0.apk` |
+| Último APK | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.17.1.apk` |
 | Repositório do App | `https://github.com/telsioisidoro786-crypton/nexfatura-app` |
 | Releases do App | `https://github.com/telsioisidoro786-crypton/nexfatura-app/releases` |
 
