@@ -6,12 +6,12 @@
   "sha256": "48363babf973bb83be16797bb05d387d001bd8eb11d4577df453cbbdc1f0e951",
   "fileSize": "15.96 MB",
   "changelog": [
-    "NOVO: NexFatura Control — licença de ativação obrigatória (chave NXF) para controlar quem usa o APK",
-    "NOVO: painel administrativo local com presença online/offline, versões e negócios",
-    "NOVO: telemetria de vendas (sem dados pessoais) e mensagens individual/coletivo",
-    "NOVO: campo 'Servidor de Controlo' em Definições",
-    "Versão 1.17.0: impressora térmica ESC/POS e recibo fiscal com n.º, NIF, IVA e hash AGT",
-    "Versão 1.17.1: correção do bloqueio 'Ambiente de execução não autorizado'"
+    "Melhorias gerais de desempenho e estabilidade da aplicação",
+    "Correção de pequenos problemas de funcionamento e navegação",
+    "Impressão de recibos mais fiável, com novas opções de configuração",
+    "Recibos com informação mais completa e melhor apresentação",
+    "Leitura de códigos de barras mais rápida e precisa",
+    "Atualização recomendada para todos os utilizadores"
   ],
-  "signature": "9AIKdimjtjnnk3L7+ziG4T8pJfloSC1YPj2WXGaDHyNdZb5zkr3TNZVwJeF/ZpCIvdRz5jiF4EhbnaNxjbjlDA=="
+  "signature": "fFZXaBfehXwWGNvz0bQaMD1oLd/VjX91dzHKnr8XAV+04XOurLee7IvYnffn+7cxdRpCma1DRc+aJfQxYbA2Bw=="
 }

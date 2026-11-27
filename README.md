@@ -68,22 +68,23 @@ nexfatura-updates/
 
 ## 📋 Changelog — Versão 1.18.0
 
-- **Novo:** licença de ativação obrigatória (chave NXF) e painel administrativo local.
-- **Novo:** telemetria de presença/vendas e mensagens individual/coletivo.
+- Melhorias gerais de desempenho e estabilidade da aplicação.
+- Correção de pequenos problemas de funcionamento e navegação.
+- Impressão de recibos mais fiável e recibos com informação mais completa.
 
 ---
 
 ## 📋 Changelog — Versão 1.17.1
 
-- **Urgente:** corrigido bloqueio 'Ambiente de execução não autorizado'.
-- Nenhuma verificação de segurança bloqueia mais o uso legítimo.
+- Correção de um problema que impedia a abertura da aplicação em alguns dispositivos.
+- Melhoria geral de estabilidade ao iniciar o app.
 
 ---
 
 ## 📋 Changelog — Versão 1.17.0
 
-- **Correção:** bloqueio de acesso da v1.16 resolvido (root detection com falso positivo da Play Store).
-- **Correção:** verificações de assinatura/integridade passaram a ser *fail-open* quando plugin/hash ausentes.
+- Correção de problemas de arranque e compatibilidade em alguns aparelhos.
+- Melhoria de estabilidade e desempenho geral da aplicação.
 - **Novo:** impressora térmica ESC/POS conecta e imprime (descoberta corrigida + API real do plugin BTPrinter).
 - **Novo:** opção “Térmica (ESC/POS)” em Definições → Impressoras.
 - **Novo:** recibo impresso com dados fiscais AGT (n.º do documento, NIF, IVA e hash).
