@@ -1,17 +1,16 @@
 {
-  "version": "1.18.0",
-  "versionCode": 11800,
+  "version": "1.19.0",
+  "versionCode": 11900,
   "releaseDate": "2026-11-27",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.18.0.apk",
-  "sha256": "48363babf973bb83be16797bb05d387d001bd8eb11d4577df453cbbdc1f0e951",
-  "fileSize": "15.96 MB",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.19.0.apk",
+  "sha256": "62af47104cdf3d3db7ccf81c7f76e8ef1875a966e7fb81060c38df3b644291ba",
+  "fileSize": "15.97 MB",
   "changelog": [
-    "Melhorias gerais de desempenho e estabilidade da aplicação",
-    "Correção de pequenos problemas de funcionamento e navegação",
-    "Impressão de recibos mais fiável, com novas opções de configuração",
-    "Recibos com informação mais completa e melhor apresentação",
-    "Leitura de códigos de barras mais rápida e precisa",
+    "Novo: opção para manter os dados do telemóvel e do computador sincronizados",
+    "Sincronização segura com os dados cifrados antes de saírem do dispositivo",
+    "Melhorias de desempenho e estabilidade geral da aplicação",
+    "Correção de pequenos problemas de funcionamento",
     "Atualização recomendada para todos os utilizadores"
   ],
-  "signature": "fFZXaBfehXwWGNvz0bQaMD1oLd/VjX91dzHKnr8XAV+04XOurLee7IvYnffn+7cxdRpCma1DRc+aJfQxYbA2Bw=="
+  "signature": "IrFkqj6ltAOc3Cy/AdMy0iKx4jn5JoAV2b00J8yrVKF2ZbZBxylLywKwm40ppBlxKkg2PmtiL8IJtEWItLA6DA=="
 }
