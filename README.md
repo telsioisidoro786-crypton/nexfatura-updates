@@ -61,8 +61,20 @@ nexfatura-updates/
 ├── README.md                 # Este arquivo
 ├── update.json               # Manifesto OTA assinado (Ed25519)
 └── apks/                     # Diretório de APKs publicados
-    └── nexfatura-1.17.0.apk  # APK da versão 1.16.0
+    └── nexfatura-1.17.0.apk  # APK da versão 1.17.0 (atual)
 ```
+
+---
+
+## 📋 Changelog — Versão 1.17.0
+
+- **Correção:** bloqueio de acesso da v1.16 resolvido (root detection com falso positivo da Play Store).
+- **Correção:** verificações de assinatura/integridade passaram a ser *fail-open* quando plugin/hash ausentes.
+- **Novo:** impressora térmica ESC/POS conecta e imprime (descoberta corrigida + API real do plugin BTPrinter).
+- **Novo:** opção “Térmica (ESC/POS)” em Definições → Impressoras.
+- **Novo:** recibo impresso com dados fiscais AGT (n.º do documento, NIF, IVA e hash).
+- **Novo:** botão “Imprimir documento” na tela Documentos Fiscais (reimpressão de FT/NC/ND).
+- **Novo:** QR Code e código de barras CODE128 na impressora térmica.
 
 ---
 
