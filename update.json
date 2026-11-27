@@ -1,15 +1,17 @@
 {
-  "version": "1.17.1",
-  "versionCode": 11701,
+  "version": "1.18.0",
+  "versionCode": 11800,
   "releaseDate": "2026-11-27",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.17.1.apk",
-  "sha256": "eea186008be4ecb98fc0ce3411a46a7e884077319f2a568f22dee928c7c4b1f6",
-  "fileSize": "15.95 MB",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.18.0.apk",
+  "sha256": "48363babf973bb83be16797bb05d387d001bd8eb11d4577df453cbbdc1f0e951",
+  "fileSize": "15.96 MB",
   "changelog": [
-    "URGENTE: corrigido 'Acesso bloqueado - Ambiente de execução não autorizado' (verificação de ambiente antes do deviceready)",
-    "CORREÇÃO: nenhuma verificação de segurança bloqueia mais o uso legítimo (auditoria preservada)",
-    "Versão 1.17.0: impressora térmica ESC/POS funcional e recibo fiscal com n.º, NIF, IVA e hash AGT",
-    "Versão 1.16.1: correção do bloqueio de root detection (Play Store como falso positivo)"
+    "NOVO: NexFatura Control — licença de ativação obrigatória (chave NXF) para controlar quem usa o APK",
+    "NOVO: painel administrativo local com presença online/offline, versões e negócios",
+    "NOVO: telemetria de vendas (sem dados pessoais) e mensagens individual/coletivo",
+    "NOVO: campo 'Servidor de Controlo' em Definições",
+    "Versão 1.17.0: impressora térmica ESC/POS e recibo fiscal com n.º, NIF, IVA e hash AGT",
+    "Versão 1.17.1: correção do bloqueio 'Ambiente de execução não autorizado'"
   ],
-  "signature": "NvQu2kom4L1val+78hKhctbhThiHt9bxiHmFKnth2QVFT/zSYDruSVUkG4v0VDynaXcC7iXcB2K9xMhlLaigAg=="
+  "signature": "9AIKdimjtjnnk3L7+ziG4T8pJfloSC1YPj2WXGaDHyNdZb5zkr3TNZVwJeF/ZpCIvdRz5jiF4EhbnaNxjbjlDA=="
 }
