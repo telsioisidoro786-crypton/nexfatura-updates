@@ -1,6 +1,6 @@
-# NexFatura — Repositório de Atualizações OTA (Over-The-Air)
+﻿# NexFatura — Repositório de Atualizações OTA (Over-The-Air)
 
-[![NexFatura PDV v1.16.0](https://img.shields.io/badge/vers%C3%A3o-1.16.0-brightgreen?style=for-the-badge)](https://github.com/telsioisidoro786-crypton/nexfatura-updates/releases)
+[![NexFatura PDV v1.17.0](https://img.shields.io/badge/vers%C3%A3o-1.17.0-brightgreen?style=for-the-badge)](https://github.com/telsioisidoro786-crypton/nexfatura-updates/releases)
 [![Status do OTA](https://img.shields.io/badge/status-ativo-success?style=for-the-badge)](https://github.com/telsioisidoro786-crypton/nexfatura-updates)
 [![Assinatura Ed25519](https://img.shields.io/badge/assinatura-Ed25519-blue?style=for-the-badge)](https://github.com/telsioisidoro786-crypton/nexfatura-updates)
 [![SHA-256 Verificado](https://img.shields.io/badge/integridade-SHA--256-blue?style=for-the-badge)](https://github.com/telsioisidoro786-crypton/nexfatura-updates)
@@ -14,12 +14,12 @@ Repositório oficial de distribuição de atualizações OTA (Over-The-Air) para
 
 | Campo | Valor |
 |-------|-------|
-| **Versão** | `1.16.0` |
-| **Código de versão** | `11600` |
-| **Data de lançamento** | `18/11/2026` |
-| **Tamanho do APK** | `15.60 MB` |
-| **SHA-256** | `f9ba51a1edeb5baa3cb3f555c7291a464e4bfa92a1a5587e9ca670096a3ee9d4` |
-| **Download** | [nexfatura-1.16.0.apk](https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.16.0.apk) |
+| **Versão** | `1.17.0` |
+| **Código de versão** | `11700` |
+| **Data de lançamento** | `27/11/2026` |
+| **Tamanho do APK** | `15.95 MB` |
+| **SHA-256** | `b12458c4daa5e6309ede8a855a93e268b14d9f8160ed2a112575d058bc7481d5` |
+| **Download** | [nexfatura-1.17.0.apk](https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.17.0.apk) |
 | **Manifesto assinado** | [`update.json`](./update.json) |
 
 ---
@@ -61,7 +61,7 @@ nexfatura-updates/
 ├── README.md                 # Este arquivo
 ├── update.json               # Manifesto OTA assinado (Ed25519)
 └── apks/                     # Diretório de APKs publicados
-    └── nexfatura-1.16.0.apk  # APK da versão 1.16.0
+    └── nexfatura-1.17.0.apk  # APK da versão 1.16.0
 ```
 
 ---
@@ -144,7 +144,7 @@ nexfatura-updates/
 | Recurso | URL |
 |---------|-----|
 | Manifesto OTA | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/update.json` |
-| Último APK | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.16.0.apk` |
+| Último APK | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.17.0.apk` |
 | Repositório do App | `https://github.com/telsioisidoro786-crypton/nexfatura-app` |
 | Releases do App | `https://github.com/telsioisidoro786-crypton/nexfatura-app/releases` |
 
