@@ -1,16 +1,16 @@
 {
-  "version": "1.21.0",
-  "versionCode": 12100,
-  "releaseDate": "2026-11-27",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.21.0.apk",
-  "sha256": "e369c733831a30cb693872d7ebfa5400e2a8aeb1e65ead8c11a1cbeeaeb8d50b",
+  "version": "1.21.4",
+  "versionCode": 12104,
+  "releaseDate": "2026-11-29",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.21.4.apk",
+  "sha256": "462354da46823566e5f3426fc12ad751231d1aa754b6c5de3354ff5da4fdd22b",
   "fileSize": "15.99 MB",
   "changelog": [
-    "Fatura impressa em duas vias: cliente e empresa",
-    "Código QR fiscal na fatura para verificação rápida",
-    "Leitor de código de barras USB mais estável no computador",
-    "Melhorias de desempenho e pequenas correções",
+    "A sessão é mantida após atualizações, sem voltar ao ecrã de login",
+    "Notificações com identidade NexFatura",
+    "Verificação de atualizações mais fiável no computador",
+    "Melhorias de estabilidade e pequenas correções",
     "Atualização recomendada para todos os utilizadores"
   ],
-  "signature": "m8+GWIrZDVk571fHUE3UeMoHeeFr7/xz1Gt4nRWF9IkftqdRG3fWX8CNSkmgbdb/sADYPI8Ou7By1pTfMhgyAg=="
+  "signature": "bKBW589wUyNW7l8HyBaAlE4ftv7Y5CuiODFCV+gDJsYjxAH2wXJCJq0isZ8HZe4z51EG7CF7J0+0hSzrEoOaBA=="
 }
