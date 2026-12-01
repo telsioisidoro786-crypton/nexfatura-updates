@@ -1,16 +1,15 @@
 {
-  "version": "1.21.4",
-  "versionCode": 12104,
-  "releaseDate": "2026-11-29",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.21.4.apk",
-  "sha256": "462354da46823566e5f3426fc12ad751231d1aa754b6c5de3354ff5da4fdd22b",
-  "fileSize": "15.99 MB",
+  "version": "1.22.0",
+  "versionCode": 12200,
+  "releaseDate": "2026-12-01",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.22.0.apk",
+  "sha256": "627c704b90a467c382a4228fa6987e229c231bddfe7b737fb455156fe1098145",
+  "fileSize": "16.01 MB",
   "changelog": [
-    "A sessão é mantida após atualizações, sem voltar ao ecrã de login",
-    "Notificações com identidade NexFatura",
-    "Verificação de atualizações mais fiável no computador",
-    "Melhorias de estabilidade e pequenas correções",
+    "Novo: dividir um pagamento entre dois métodos (pagamento misto)",
+    "Nova área de Despesas com resumo mensal e por categoria",
+    "Melhorias de desempenho e pequenas correções",
     "Atualização recomendada para todos os utilizadores"
   ],
-  "signature": "bKBW589wUyNW7l8HyBaAlE4ftv7Y5CuiODFCV+gDJsYjxAH2wXJCJq0isZ8HZe4z51EG7CF7J0+0hSzrEoOaBA=="
+  "signature": "nzVTE8wTBC+hG5FC67WE0ijO2i9tSYlbNek+U7P4Li6/EMe3GpWVpQ5OmPT1HODbIRuQCbLf8BAdSIfqvKALBQ=="
 }

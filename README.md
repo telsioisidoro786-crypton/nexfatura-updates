@@ -14,12 +14,12 @@ Repositório oficial de distribuição de atualizações OTA (Over-The-Air) para
 
 | Campo | Valor |
 |-------|-------|
-| **Versão** | `1.21.4` |
-| **Código de versão** | `12104` |
+| **Versão** | `1.22.0` |
+| **Código de versão** | `12200` |
 | **Data de lançamento** | `27/11/2026` |
 | **Tamanho do APK** | `15.95 MB` |
-| **SHA-256** | `462354da46823566e5f3426fc12ad751231d1aa754b6c5de3354ff5da4fdd22b` |
-| **Download** | [nexfatura-1.21.4.apk](https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.21.4.apk) |
+| **SHA-256** | `627c704b90a467c382a4228fa6987e229c231bddfe7b737fb455156fe1098145` |
+| **Download** | [nexfatura-1.22.0.apk](https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.22.0.apk) |
 | **Manifesto assinado** | [`update.json`](./update.json) |
 
 ---
@@ -61,8 +61,15 @@ nexfatura-updates/
 ├── README.md                 # Este arquivo
 ├── update.json               # Manifesto OTA assinado (Ed25519)
 └── apks/                     # Diretório de APKs publicados
-    └── nexfatura-1.21.4.apk  # APK da versão 1.17.0 (atual)
+    └── nexfatura-1.22.0.apk  # APK da versão 1.17.0 (atual)
 ```
+
+---
+
+## 📋 Changelog — Versão 1.22.0
+
+- Pagamento misto (dois métodos na mesma venda).
+- Área de Despesas com resumo mensal.
 
 ---
 
@@ -199,7 +206,7 @@ nexfatura-updates/
 | Recurso | URL |
 |---------|-----|
 | Manifesto OTA | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/update.json` |
-| Último APK | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.21.4.apk` |
+| Último APK | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.22.0.apk` |
 | Repositório do App | `https://github.com/telsioisidoro786-crypton/nexfatura-app` |
 | Releases do App | `https://github.com/telsioisidoro786-crypton/nexfatura-app/releases` |
 
