@@ -14,12 +14,12 @@ Repositório oficial de distribuição de atualizações OTA (Over-The-Air) para
 
 | Campo | Valor |
 |-------|-------|
-| **Versão** | `1.23.0` |
-| **Código de versão** | `12300` |
+| **Versão** | `1.24.0` |
+| **Código de versão** | `12400` |
 | **Data de lançamento** | `27/11/2026` |
 | **Tamanho do APK** | `15.95 MB` |
-| **SHA-256** | `6b976d20e5275a170ecdf56ecd3d1f2ef130a0c655519174c02c4d7c35d2320c` |
-| **Download** | [nexfatura-1.23.0.apk](https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.23.0.apk) |
+| **SHA-256** | `69f1ca974d8f1326d0075ec5860b2bd358669506a9e2bcbf078915ba10a6d6e7` |
+| **Download** | [nexfatura-1.24.0.apk](https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.24.0.apk) |
 | **Manifesto assinado** | [`update.json`](./update.json) |
 
 ---
@@ -61,8 +61,14 @@ nexfatura-updates/
 ├── README.md                 # Este arquivo
 ├── update.json               # Manifesto OTA assinado (Ed25519)
 └── apks/                     # Diretório de APKs publicados
-    └── nexfatura-1.23.0.apk  # APK da versão 1.17.0 (atual)
+    └── nexfatura-1.24.0.apk  # APK da versão 1.17.0 (atual)
 ```
+
+---
+
+## 📋 Changelog — Versão 1.24.0
+
+- Lotes e validade, perfil contabilista, faturação recorrente e alertas de stock.
 
 ---
 
@@ -212,7 +218,7 @@ nexfatura-updates/
 | Recurso | URL |
 |---------|-----|
 | Manifesto OTA | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/update.json` |
-| Último APK | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.23.0.apk` |
+| Último APK | `https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.24.0.apk` |
 | Repositório do App | `https://github.com/telsioisidoro786-crypton/nexfatura-app` |
 | Releases do App | `https://github.com/telsioisidoro786-crypton/nexfatura-app/releases` |
 

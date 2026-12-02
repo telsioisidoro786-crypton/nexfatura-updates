@@ -1,15 +1,17 @@
 {
-  "version": "1.23.0",
-  "versionCode": 12300,
+  "version": "1.24.0",
+  "versionCode": 12400,
   "releaseDate": "2026-12-02",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.23.0.apk",
-  "sha256": "6b976d20e5275a170ecdf56ecd3d1f2ef130a0c655519174c02c4d7c35d2320c",
-  "fileSize": "16.02 MB",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.24.0.apk",
+  "sha256": "69f1ca974d8f1326d0075ec5860b2bd358669506a9e2bcbf078915ba10a6d6e7",
+  "fileSize": "16.03 MB",
   "changelog": [
-    "Novo: pagamentos por Multicaixa com referência no recibo",
-    "Entidade Multicaixa configurável nas definições",
+    "Novo: registo de lotes e datas de validade nas compras",
+    "Novo: alertas de stock e validades ao abrir a aplicação",
+    "Novo: perfil Contabilista com acesso só a relatórios e SAF-T",
+    "Novo: faturação recorrente para clientes habituais",
     "Melhorias de desempenho e pequenas correções",
     "Atualização recomendada para todos os utilizadores"
   ],
-  "signature": "mvYOO8sMOrVwMoLuKjlbJAhe3HW7mWYzmQciOhOwEZFS2BG0DCNpQzBG+HdoHO/rkd4zSuWb10SWdWff0TTjCA=="
+  "signature": "EwYWWCVU1mOLD6zNyLdc1HJWlWIfwHsPRzwaUchs3lTzjx7seuDQcac9o0dLhTz1AzAblcMv7kLdbRZiH5fHAg=="
 }
