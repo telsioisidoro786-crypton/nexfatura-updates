@@ -1,15 +1,15 @@
 {
-  "version": "1.22.0",
-  "versionCode": 12200,
-  "releaseDate": "2026-12-01",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.22.0.apk",
-  "sha256": "627c704b90a467c382a4228fa6987e229c231bddfe7b737fb455156fe1098145",
-  "fileSize": "16.01 MB",
+  "version": "1.23.0",
+  "versionCode": 12300,
+  "releaseDate": "2026-12-02",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.23.0.apk",
+  "sha256": "6b976d20e5275a170ecdf56ecd3d1f2ef130a0c655519174c02c4d7c35d2320c",
+  "fileSize": "16.02 MB",
   "changelog": [
-    "Novo: dividir um pagamento entre dois métodos (pagamento misto)",
-    "Nova área de Despesas com resumo mensal e por categoria",
+    "Novo: pagamentos por Multicaixa com referência no recibo",
+    "Entidade Multicaixa configurável nas definições",
     "Melhorias de desempenho e pequenas correções",
     "Atualização recomendada para todos os utilizadores"
   ],
-  "signature": "nzVTE8wTBC+hG5FC67WE0ijO2i9tSYlbNek+U7P4Li6/EMe3GpWVpQ5OmPT1HODbIRuQCbLf8BAdSIfqvKALBQ=="
+  "signature": "mvYOO8sMOrVwMoLuKjlbJAhe3HW7mWYzmQciOhOwEZFS2BG0DCNpQzBG+HdoHO/rkd4zSuWb10SWdWff0TTjCA=="
 }
