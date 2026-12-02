@@ -1,17 +1,15 @@
 {
-  "version": "1.24.0",
-  "versionCode": 12400,
+  "version": "1.25.0",
+  "versionCode": 12500,
   "releaseDate": "2026-12-02",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.24.0.apk",
-  "sha256": "69f1ca974d8f1326d0075ec5860b2bd358669506a9e2bcbf078915ba10a6d6e7",
-  "fileSize": "16.03 MB",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.25.0.apk",
+  "sha256": "77de7831ac89f0ccc78765e4528b4ad849aef3fa1cf030125274c1b829889f04",
+  "fileSize": "16.04 MB",
   "changelog": [
-    "Novo: registo de lotes e datas de validade nas compras",
-    "Novo: alertas de stock e validades ao abrir a aplicação",
-    "Novo: perfil Contabilista com acesso só a relatórios e SAF-T",
-    "Novo: faturação recorrente para clientes habituais",
+    "Novo: ecrã de impressão de etiquetas com seleção múltipla de produtos",
+    "Quantidade de etiquetas configurável por produto",
     "Melhorias de desempenho e pequenas correções",
     "Atualização recomendada para todos os utilizadores"
   ],
-  "signature": "EwYWWCVU1mOLD6zNyLdc1HJWlWIfwHsPRzwaUchs3lTzjx7seuDQcac9o0dLhTz1AzAblcMv7kLdbRZiH5fHAg=="
+  "signature": "ymoAqhvS/+6l9nIaZd8DTL0VKwirid+pZmWbbuU49QDBsGCoBfTH0YUZIsx/KIbngON0Q9uf4tMNuRlVZw8DCw=="
 }
