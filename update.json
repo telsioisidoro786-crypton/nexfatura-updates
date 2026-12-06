@@ -1,15 +1,17 @@
 {
-  "version": "1.25.0",
-  "versionCode": 12500,
-  "releaseDate": "2026-12-02",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.25.0.apk",
-  "sha256": "77de7831ac89f0ccc78765e4528b4ad849aef3fa1cf030125274c1b829889f04",
-  "fileSize": "16.04 MB",
+  "version": "1.26.0",
+  "versionCode": 12600,
+  "releaseDate": "2026-12-06",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.26.0.apk",
+  "sha256": "c9d2f822eb3d2fae8eb7c77d0462260fc254745aaed6911451d2c85c163bd534",
+  "fileSize": "16.19 MB",
   "changelog": [
-    "Novo: ecrã de impressão de etiquetas com seleção múltipla de produtos",
-    "Quantidade de etiquetas configurável por produto",
-    "Melhorias de desempenho e pequenas correções",
+    "Novo: ecrã de apresentação 'Como Funciona' com animações",
+    "Novo: Visão Geral com gráficos de vendas, pagamentos e produtos",
+    "Melhorias na velocidade e estabilidade das vendas",
+    "Correção: botões do carrinho e ajuste de stock",
+    "Correção: recuperação de PIN esquecido",
     "Atualização recomendada para todos os utilizadores"
   ],
-  "signature": "ymoAqhvS/+6l9nIaZd8DTL0VKwirid+pZmWbbuU49QDBsGCoBfTH0YUZIsx/KIbngON0Q9uf4tMNuRlVZw8DCw=="
+  "signature": "9/J1XbLugNwFGWMr9+vHMvVePi/COI/J9VdC8ESZWOUrrH3R+IzPCnXHJ/YFc61ESggbt1hcc+QIKmEdsHXOCA=="
 }
