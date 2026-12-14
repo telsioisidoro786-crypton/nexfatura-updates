@@ -1,16 +1,16 @@
 {
-  "version": "1.26.2",
-  "versionCode": 12602,
+  "version": "1.26.3",
+  "versionCode": 12603,
   "releaseDate": "2026-12-15",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.26.2.apk",
-  "sha256": "7887bc9cbe5adea11301b6aa1c7417e5f3583f4f0dae649ba0f231dad3565be7",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.26.3.apk",
+  "sha256": "acdebd30cf51a0c6da251c5533ca71836ab5fcba83200fbdfcb85ae5e4d1754c",
   "fileSize": "16.21 MB",
   "changelog": [
     "Novo: apresentação animada de entrada e ecrã 'Como Funciona'",
     "Novo: Visão Geral com gráficos de vendas, pagamentos e produtos",
-    "Correção: leitor de código de barras, ativação e sincronização",
-    "Correção: textos de atualização e painel de controlo",
+    "Correção: botão finalizar venda nas entregas e textos de atualização",
+    "Correção: ecrã inicial do aplicativo e painel de licenças",
     "Atualização recomendada para todos os utilizadores"
   ],
-  "signature": "6YiPmG+H8JXFqpsxpk315eDNi4Ej+cfj2+emET78I2/YltXH55A4mNIGspHi+q5jJU05cIVvCrleg6IFXqVLBw=="
+  "signature": "pOVuEK8ioTJ/mRIUQ8dkVi44aUKnntlwqCsh+0gng4mBF/1cQfXs2YuWxq41ovqFyyFzcqv1Eiu16ZffHMPLAA=="
 }
