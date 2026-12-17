@@ -1,16 +1,16 @@
 {
-  "version": "1.27.3",
-  "versionCode": 12703,
+  "version": "1.27.4",
+  "versionCode": 12704,
   "releaseDate": "2026-12-17",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.27.3.apk",
-  "sha256": "898c7119fc79b8e75ec031da5fcdbaf3eca44363b954710993c88791cbd066d1",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.27.4.apk",
+  "sha256": "59bea9c0d32b95ba860841954138e07969946e10237c3941ee227a9e20808981",
   "fileSize": "16.21 MB",
   "changelog": [
-    "Novo: apresentação animada de entrada com monograma NexFatura",
-    "Novo: ecrã 'Como Funciona' com animações",
+    "Novo: apresentação animada de entrada e ecrã 'Como Funciona'",
     "Novo: Visão Geral com gráficos de vendas, pagamentos e produtos",
-    "Melhorias de segurança, desempenho e correções",
+    "Melhorias no painel de controlo e proteção dos dados",
+    "Correção: leitor de códigos, ativação, sincronização e arranque",
     "Atualização recomendada para todos os utilizadores"
   ],
-  "signature": "vu4b/0h/YTFX5qQNN1lq5Jfd4oXB0wh13O+BNgoL/YnyWOIiY25lKVCDlZHn3QX46fIHmy55s9OF8m+dsNb8Dg=="
+  "signature": "Se8SeE8vBzob/20TkkG/EgQ4dRPQD8OntUABXjvgAKe+h+ymtlJVf0XbumuRT2//YHfAfNMpeHsLDP/tUwrzAQ=="
 }
