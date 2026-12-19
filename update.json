@@ -1,16 +1,20 @@
 {
-  "version": "1.27.6",
-  "versionCode": 12706,
-  "releaseDate": "2026-12-18",
-  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.27.6.apk",
-  "sha256": "2c433a33994756b783e7efdfc52176f26df2d8d6a8884dc2ef9ecc835a57c28e",
-  "fileSize": "16.21 MB",
+  "version": "1.27.7",
+  "versionCode": 12707,
+  "releaseDate": "2026-12-19",
+  "downloadUrl": "https://telsioisidoro786-crypton.github.io/nexfatura-updates/apks/nexfatura-1.27.7.apk",
+  "sha256": "E5C581AD6AB988565E3E1DB5932B7FDBE26152ADB4493C783399F40D2FC11CAF",
+  "fileSize": "16.26 MB",
   "changelog": [
-    "Novo: alertas acionáveis na Visão Geral",
-    "Novo: apresentação animada de entrada e ecrã 'Como Funciona'",
-    "Novo: gráficos de vendas, pagamentos e produtos",
-    "Melhorias de segurança, estabilidade e painel de controlo",
-    "Atualização recomendada para todos os utilizadores"
+    "NOVO: Ativação por QR Code (circuito completo, sem digitar o ID)",
+    "  - APK → Painel: Activation.deviceIdQr() gera QR com NEXFATURA-ID:<uuid>; o painel lê pela webcam",
+    "  - Painel → APK: botão 'QR de ativação' gera QR com o token Ed25519 completo (~455 bytes); o APK lê sem ficheiro, sem rede",
+    "  - 'Importar ficheiro .nxact' mantido como fallback",
+    "  - qrcode-generator (ISO 18004 válido) substitui o qr.js legado para leitura por scanners reais",
+    "  - scanActivationQr(): cadeia ML Kit → BarcodeDetector → ZXing com timeout de 30s e liberação da câmera",
+    "SEGURANÇA: inalterada — o QR contém o mesmo token assinado Ed25519; qualquer alteração invalida a assinatura",
+    "Segurança: versão de produto sincronizada em config.xml, package.json e fiscal/index.js",
+    "Versão 1.27.7 — ativação por QR Code (circuito zero digitação)"
   ],
-  "signature": "N4Dwwdux2LYJuh250pt5eNBrC+DpGNdWHwbUplb5msjhyiFrcFINkqN14+nusrLGmNSOyKbvLI4yPr6Qx9VIBA=="
+  "signature": "wFJrzTJA/hLFnpasuzVoOrMaSykn7XZF0tHYdRZRjOzxrXQqtC8bSttrj4b9FKtxJH7FA1Hlqy4PH6sPjXDuBA=="
 }
